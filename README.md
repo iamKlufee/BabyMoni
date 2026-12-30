@@ -1,5 +1,7 @@
 # BabyMoni
 
+[**Download Android APK (ARM64) / 下载安卓 APK（ARM64）**](https://github.com/iamKlufee/BabyMoni/releases/download/v0.1.7-preview.1/BabyMoni-0.1.7-arm64-v8a-debug.apk) · [v0.1.7 preview](https://github.com/iamKlufee/BabyMoni/releases/tag/v0.1.7-preview.1)
+
 BabyMoni is an Android bedside baby monitor. It detects crying, repeated short calls, and a face going out of view. Audio and camera frames are processed on the bedside device. Email alerts contain the event and its time.
 
 BabyMoni 是一款 Android 床旁监控应用，在设备本地分析哭声、反复短叫和面部检测结果，可通过邮件发送文字提醒。
