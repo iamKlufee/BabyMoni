@@ -1,0 +1,13 @@
+<resources>
+    <color name="baby_canvas">#FDF9F5</color>
+    <color name="baby_surface">#FFFEFC</color>
+    <color name="baby_ink">#30243B</color>
+    <color name="baby_muted">#695F70</color>
+    <color name="baby_primary">#604581</color>
+    <color name="baby_lavender">#F1EAF7</color>
+    <color name="baby_peach">#F7E8DE</color>
+    <color name="baby_line">#E9E0E7</color>
+    <color name="baby_ready">#356550</color>
+    <color name="baby_alert">#A43650</color>
+    <color name="baby_viewfinder">#AFEFDA</color>
+</resources>

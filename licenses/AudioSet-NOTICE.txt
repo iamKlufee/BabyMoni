@@ -1,0 +1,12 @@
+AudioSet labels
+
+The bundled yamnet_label_list.txt is the label list distributed with Google
+MediaPipe's YAMNet v1. It is included without changes to that file.
+
+The class labels draw from the AudioSet ontology by Google Inc. The
+ontology is licensed under Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0).
+
+AudioSet source and licensing: https://research.google.com/audioset/download.html
+CC BY-SA 4.0 license: https://creativecommons.org/licenses/by-sa/4.0/
+YAMNet model and label file: https://huggingface.co/litert-community/MediaPipe-AudioClassifier-YAMNet

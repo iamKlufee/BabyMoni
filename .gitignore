@@ -1,0 +1,15 @@
+**/build/
+**/.gradle/
+**/.idea/
+**/.hvigor/
+**/oh_modules/
+**/local.properties
+**/node_modules/
+android/app/libs/
+dist/
+*.p12
+*.cer
+*.p7b
+*.jks
+*.keystore
+.DS_Store

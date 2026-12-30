@@ -1,0 +1,51 @@
+# BabyMoni
+
+BabyMoni is an Android bedside baby monitor. It detects crying, repeated short calls, and a face going out of view. Audio and camera frames are processed on the bedside device. Email alerts contain the event and its time.
+
+BabyMoni 是一款 Android 床旁监控应用，在设备本地分析哭声、反复短叫和面部检测结果，可通过邮件发送文字提醒。
+
+## Device requirements / 设备要求
+
+| English | 简体中文 |
+| --- | --- |
+| **Android version** · Android 8.0 (API 26) or later. | **系统版本** · Android 8.0（API 26）或以上。 |
+| **APK** · Use `arm64-v8a` for phones with 64-bit ARM Android, or `x86_64` for an x86-64 Android emulator. Both builds require a 64-bit Android system. | **安装包** · 运行 64 位 ARM Android 的手机选 `arm64-v8a`，x86-64 安卓模拟器选 `x86_64`。两个安装包均要求 64 位 Android 系统。 |
+| **Hardware and network** · Face detection uses a rear camera. Cry and short-call detection use a microphone. Sending email alerts requires an internet connection. | **硬件和网络** · 面部监测需要后置摄像头，哭声和短叫监测需要麦克风，发送邮件提醒需要联网。 |
+| **16 KB memory pages** · The current APK includes 4 KB-aligned native libraries. Compatibility on devices using 16 KB pages remains unverified. [Android compatibility guide](https://developer.android.com/guide/practices/page-sizes) | **16 KB 内存页** · 当前 APK 的原生库按 4 KB 对齐，使用 16 KB 内存页的设备兼容性待验证。[Android 兼容说明](https://developer.android.com/guide/practices/page-sizes) |
+
+## Use BabyMoni
+
+1. Choose the detection options and grant microphone or camera access when prompted.
+2. Open **Email settings**, configure a sender and recipient, and send a test email.
+3. Tap **Start monitoring** and leave the monitoring screen open. Monitoring stops when the app leaves that screen.
+
+Use **Language** to switch to English or Simplified Chinese, or follow the device language.
+
+## Build
+
+Use JDK 17 and Android SDK 34.
+
+Save these runtime libraries under `android/app/libs/` using the filenames below.
+
+| Local filename | Maven Central download |
+| --- | --- |
+| `opencv.aar` | [OpenCV 4.10.0](https://repo.maven.apache.org/maven2/org/opencv/opencv/4.10.0/opencv-4.10.0.aar) |
+| `tensorflow-lite.aar` | [TensorFlow Lite 2.14.0](https://repo.maven.apache.org/maven2/org/tensorflow/tensorflow-lite/2.14.0/tensorflow-lite-2.14.0.aar) |
+| `tensorflow-lite-api.aar` | [TensorFlow Lite API 2.14.0](https://repo.maven.apache.org/maven2/org/tensorflow/tensorflow-lite-api/2.14.0/tensorflow-lite-api-2.14.0.aar) |
+
+Open `android/` in Android Studio or run these commands from the repository root with the SDK configured.
+
+```sh
+cd android
+./gradlew :app:testDebugUnitTest :app:assembleDebug
+```
+
+Debug APKs are written to `android/app/build/outputs/apk/debug/`.
+
+## Models and licenses
+
+- **YAMNet v1**, credited to Google MediaPipe, provides audio classification under Apache 2.0. [Model card](https://huggingface.co/litert-community/MediaPipe-AudioClassifier-YAMNet) · [License](licenses/Apache-2.0.txt)
+- **YuNet 2023mar** by Wei Wu, Hanyang Peng, and Shiqi Yu provides face detection. OpenCV Zoo distributes these weights under the MIT License. [Model card](https://huggingface.co/opencv/face_detection_yunet) · [License](licenses/YuNet-MIT.txt)
+- **AudioSet**, by Google, provides the sound category names for YAMNet. Its ontology is licensed under CC BY-SA 4.0. [Attribution](licenses/AudioSet-NOTICE.txt)
+
+In the app, open **About BabyMoni** to read the bundled license and attribution files.
