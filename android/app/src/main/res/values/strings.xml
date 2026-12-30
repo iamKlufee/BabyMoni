@@ -10,6 +10,8 @@
     <string name="close">Close</string>
     <string name="about_babymoni">About BabyMoni</string>
     <string name="about_description">BabyMoni runs on a bedside Android device. It processes audio and camera frames on the device and can send email alerts.</string>
+    <string name="about_story_title" translatable="false">Why I built BabyMoni</string>
+    <string name="about_story" translatable="false">I started BabyMoni after my daughter was born. I worried that she could suffocate if a blanket or loose clothing covered her face while she slept. I wanted an alert if her face stayed out of view, so I could go and check on her. I also work in my study while she sleeps in her crib, and I can’t always hear her cry or call out when she wakes up. That’s why I added crying and short-call detection with email alerts. I wanted to put a spare Android phone to use, with both kinds of detection running on the device.</string>
     <string name="about_model_credits">Models and attribution</string>
     <string name="about_yamnet_name" translatable="false">YAMNet v1</string>
     <string name="about_yamnet_details">Detects crying and supplies scores for short-call alerts. The bundled model is credited to Google MediaPipe.</string>

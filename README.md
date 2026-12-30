@@ -4,6 +4,10 @@ BabyMoni is an Android bedside baby monitor. It detects crying, repeated short c
 
 BabyMoni 是一款 Android 床旁监控应用，在设备本地分析哭声、反复短叫和面部检测结果，可通过邮件发送文字提醒。
 
+## Why I built BabyMoni
+
+I started BabyMoni after my daughter was born. I worried that she could suffocate if a blanket or loose clothing covered her face while she slept. I wanted an alert if her face stayed out of view, so I could go and check on her. I also work in my study while she sleeps in her crib, and I can’t always hear her cry or call out when she wakes up. That’s why I added crying and short-call detection with email alerts. I wanted to put a spare Android phone to use, with both kinds of detection running on the device.
+
 ## Device requirements / 设备要求
 
 | English | 简体中文 |

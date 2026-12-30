@@ -670,6 +670,8 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
     private fun showAbout() {
         val content = column().apply { setPadding(dp(22), dp(8), dp(22), dp(14)) }
         content.addView(text(getString(R.string.about_description), 15, ink))
+        content.addSpaced(heading(getString(R.string.about_story_title)), 16)
+        content.addSpaced(text(getString(R.string.about_story), 15, ink), 4)
         content.addSpaced(heading(getString(R.string.about_model_credits)), 16)
 
         fun addEntry(name: Int, details: Int, document: Int, assetName: String) {
