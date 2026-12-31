@@ -1,14 +1,14 @@
 # BabyMoni
 
-[**Download Android APK (ARM64) / 下载安卓 APK（ARM64）**](https://github.com/iamKlufee/BabyMoni/releases/download/v0.1.7-preview.1/BabyMoni-0.1.7-arm64-v8a-debug.apk) · [v0.1.7 preview](https://github.com/iamKlufee/BabyMoni/releases/tag/v0.1.7-preview.1)
+[**Download Android APK (ARM64) / 下载安卓 APK（ARM64）**](https://github.com/iamKlufee/BabyMoni/releases/download/v0.1.9-preview.1/BabyMoni-0.1.9-arm64-v8a-debug.apk) · [v0.1.9 preview](https://github.com/iamKlufee/BabyMoni/releases/tag/v0.1.9-preview.1)
 
 BabyMoni is an Android bedside monitor. Its main features are detecting sustained crying and repeated short calls, and checking whether a face is visible in the camera view. Audio and camera frames are processed on the device, and alerts can be sent by email.
 
 BabyMoni 是一款 Android 床旁监控应用，主要在设备本地检测持续哭声、反复短叫，以及摄像头画面中是否能检测到宝宝的脸，并可通过邮件发送提醒。
 
-**New in the v0.1.9 development build** · The optional **Face covering alert (experimental)** flags possible covering of the nose or mouth. It is off by default and has not been validated on infants. The APK linked above is the v0.1.7 preview.
+**New in the v0.1.9 preview** · The optional **Face covering alert (experimental)** flags possible covering of the nose or mouth. It is off by default and has not been validated on infants.
 
-**v0.1.9 开发版新增** · 可选的「口鼻遮挡预警（实验）」会提示疑似遮挡，默认关闭，尚未在婴儿场景验证。上方链接下载的是 v0.1.7 预览版。
+**v0.1.9 预览版新增** · 可选的「口鼻遮挡预警（实验）」会提示疑似遮挡，默认关闭，尚未在婴儿场景验证。
 
 ## Screenshots
 
