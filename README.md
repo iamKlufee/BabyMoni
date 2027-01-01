@@ -20,6 +20,30 @@ BabyMoni 可以把闲置安卓手机变成床旁婴儿监控器。它在本机�
 
 I started BabyMoni after my daughter was born. I worried that she could suffocate if a blanket or loose clothing covered her face while she slept. I wanted an alert if her face stayed out of view, so I could go and check on her. I also work in my study while she sleeps in her crib, and I can’t always hear her cry or call out when she wakes up. That’s why I added crying and short-call detection with email alerts. I wanted to put a spare Android phone to use, with both kinds of detection running on the device.
 
+## Use a spare Android phone as a bedside monitor
+
+If you're working in another room while your baby naps, leave an Android phone running BabyMoni and receive alerts in the email app or webmail you already use. You can turn on microphone monitoring, camera monitoring, or both. An old phone with a working camera or microphone can serve as the monitor.
+
+## What BabyMoni detects
+
+### Baby cry detection and short-call alerts
+
+The microphone checks for sustained crying and repeated brief calls, with separate switches for the two alerts. The app shows the recent cry score and lets you adjust the crying threshold. Use **Calibrate with a cry recording** to try the detector on a recording saved on the phone. You can also add a background sample to check whether common room noise triggers a false alert.
+
+### Face visibility in the camera view
+
+The rear camera checks whether it can see a face and shows a detection box in the preview. If a face stays out of view, BabyMoni can send an alert to prompt you to check in person. Face visibility describes what the camera can see in the current view.
+
+### Experimental face covering alerts
+
+In the v0.1.9 APK, the optional **Face covering alert** estimates whether part of the nose or mouth area may be covered. Face visibility and face covering are separate checks. The camera can still locate a face when part of it is covered. The experimental check can show an uncertain result when the face is hard to see. To try it, pause monitoring, enable **Face detection** and **Face covering alert**, then start monitoring again.
+
+## Email alerts and on-device processing
+
+The phone analyzes the camera frames and microphone audio locally. For email delivery, configure a sending account and the address that should receive alerts. BabyMoni includes presets for Gmail, Yahoo Mail, iCloud Mail, NetEase 163 and 126, and QQ Mail, plus a custom SMTP option. Use **Send a test email** to check delivery before enabling automatic alerts.
+
+The monitoring phone needs internet access to send email. Wi-Fi is sufficient for a spare phone without a cellular plan. The device that receives the email can use a different network. You can still use the local detection screen without configuring email.
+
 ## Device requirements / 设备要求
 
 | English | 简体中文 |
@@ -31,15 +55,16 @@ I started BabyMoni after my daughter was born. I worried that she could suffocat
 
 ## Set up BabyMoni on an Android phone
 
-1. Choose the detection options and grant microphone or camera access when prompted.
-2. Open **Email settings**, configure a sender and recipient, and send a test email.
-3. Tap **Start monitoring** and leave the monitoring screen open. Monitoring stops when the app leaves that screen.
+1. Install the ARM64 preview APK on the Android phone you want to reuse.
+2. Choose which detection features to run. Grant microphone and camera permissions for the features you turn on when Android prompts you.
+3. To receive alerts off the monitoring phone, open **Email settings**, configure your sender and recipient, and send a test email. Turn on automatic alerts after confirming it arrives.
+4. Tap **Start monitoring** and leave BabyMoni visible. The app keeps the screen awake while it is open and stops monitoring when it goes into the background.
 
 Use **Language** to switch to English or Simplified Chinese, or follow the device language.
 
 ## Build
 
-Use JDK 17 and Android SDK 34.
+Use JDK 17 and Android SDK 34. The public source builds the core monitoring features. The v0.1.9 preview APK linked above includes the experimental face covering check.
 
 Save these runtime libraries under `android/app/libs/` using the filenames below.
 
@@ -66,3 +91,7 @@ Debug APKs are written to `android/app/build/outputs/apk/debug/`.
 - **AudioSet**, by Google, provides the sound category names for YAMNet. Its ontology is licensed under CC BY-SA 4.0. [Attribution](licenses/AudioSet-NOTICE.txt)
 
 In the app, open **About BabyMoni** to read the bundled license and attribution files.
+
+## Feedback and device compatibility
+
+If you try BabyMoni on another Android phone, share your phone model, Android version, and which detection features you used. A short description of the room lighting or background noise can help explain a missed or unexpected alert. [Report a problem or suggest an improvement](https://github.com/iamKlufee/BabyMoni/issues)
