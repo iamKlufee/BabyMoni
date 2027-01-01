@@ -1,10 +1,10 @@
-# BabyMoni
+# BabyMoni – Android baby monitor with email alerts
 
 [**Download Android APK (ARM64) / 下载安卓 APK（ARM64）**](https://github.com/iamKlufee/BabyMoni/releases/download/v0.1.9-preview.1/BabyMoni-0.1.9-arm64-v8a-debug.apk) · [v0.1.9 preview](https://github.com/iamKlufee/BabyMoni/releases/tag/v0.1.9-preview.1)
 
-BabyMoni is an Android bedside monitor. Its main features are detecting sustained crying and repeated short calls, and checking whether a face is visible in the camera view. Audio and camera frames are processed on the device, and alerts can be sent by email.
+BabyMoni turns a spare Android phone into a baby monitor with email alerts. It detects sustained baby crying and repeated short calls, and checks whether a face is visible in the camera view. Audio and camera frames are processed on the phone. Alert emails contain the event and its time.
 
-BabyMoni 是一款 Android 床旁监控应用，主要在设备本地检测持续哭声、反复短叫，以及摄像头画面中是否能检测到宝宝的脸，并可通过邮件发送提醒。
+BabyMoni 可以把闲置安卓手机变成床旁婴儿监控器。它在本机检测持续哭声、反复短叫，以及宝宝的脸是否还在摄像头画面中，并可通过邮件发送事件和时间。
 
 **New in the v0.1.9 preview** · The optional **Face covering alert (experimental)** flags possible covering of the nose or mouth. It is off by default and has not been validated on infants.
 
@@ -29,7 +29,7 @@ I started BabyMoni after my daughter was born. I worried that she could suffocat
 | **Hardware and network** · Face detection uses a rear camera. Cry and short-call detection use a microphone. Sending email alerts requires an internet connection. | **硬件和网络** · 面部监测需要后置摄像头，哭声和短叫监测需要麦克风，发送邮件提醒需要联网。 |
 | **16 KB memory pages** · The current APK includes 4 KB-aligned native libraries. Compatibility on devices using 16 KB pages remains unverified. [Android compatibility guide](https://developer.android.com/guide/practices/page-sizes) | **16 KB 内存页** · 当前 APK 的原生库按 4 KB 对齐，使用 16 KB 内存页的设备兼容性待验证。[Android 兼容说明](https://developer.android.com/guide/practices/page-sizes) |
 
-## Use BabyMoni
+## Set up BabyMoni on an Android phone
 
 1. Choose the detection options and grant microphone or camera access when prompted.
 2. Open **Email settings**, configure a sender and recipient, and send a test email.
@@ -58,10 +58,11 @@ cd android
 
 Debug APKs are written to `android/app/build/outputs/apk/debug/`.
 
-## Models and licenses
+## On-device models and licenses
 
 - **YAMNet v1**, credited to Google MediaPipe, provides audio classification under Apache 2.0. [Model card](https://huggingface.co/litert-community/MediaPipe-AudioClassifier-YAMNet) · [License](licenses/Apache-2.0.txt)
 - **YuNet 2023mar** by Wei Wu, Hanyang Peng, and Shiqi Yu provides face detection. OpenCV Zoo distributes these weights under the MIT License. [Model card](https://huggingface.co/opencv/face_detection_yunet) · [License](licenses/YuNet-MIT.txt)
+- **FaceOcc v1.0.0** estimates which parts of a face are visible for the experimental covering alert in the v0.1.9 preview APK. The APK bundles the checkpoint's MIT license and attribution. [Model card](https://huggingface.co/mertakin/FaceOcc)
 - **AudioSet**, by Google, provides the sound category names for YAMNet. Its ontology is licensed under CC BY-SA 4.0. [Attribution](licenses/AudioSet-NOTICE.txt)
 
 In the app, open **About BabyMoni** to read the bundled license and attribution files.
